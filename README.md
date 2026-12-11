@@ -474,7 +474,7 @@ env.close()
 
 ### Learned Policy:
 
-<img width="275" height="133" alt="image" src="https://github.com/user-attachments/assets/91c64938-cdd5-4426-a236-190709d156da" />
+<img width="377" height="188" alt="image" src="https://github.com/user-attachments/assets/b8f08bfa-d2f4-4a6c-9376-20c5a390d6c3" />
 
 
 ### Average reward over last 1000 episodes: ...
