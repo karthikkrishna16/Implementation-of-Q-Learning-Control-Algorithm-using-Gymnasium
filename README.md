@@ -469,7 +469,7 @@ env.close()
 
 ### Estimated State-Value Function:
 
-<img width="483" height="134" alt="image" src="https://github.com/user-attachments/assets/62831879-f782-4515-a425-b398dd32516b" />
+<img width="467" height="158" alt="image" src="https://github.com/user-attachments/assets/5b45fbb6-2769-4f4e-b09f-e21b24ca443d" />
 
 
 ### Learned Policy:
